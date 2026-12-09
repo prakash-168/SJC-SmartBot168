@@ -1,0 +1,13 @@
+Copy your official PDF files into this folder.
+
+Suggested filenames:
+- department.pdf
+- faculty.pdf
+- syllabus.pdf
+- activities.pdf
+
+Important:
+1. Use verified and up-to-date department documents.
+2. The chatbot can only answer facts present in the PDFs.
+3. Scanned/image-only PDFs may need OCR before their text can be searched.
+4. Do not assume the Head of Department's name unless it appears in an official current document.
